@@ -4477,5 +4477,116 @@
     "publicationStatus": "source-only",
     "publicationNote": "该版本采用 arXiv 非独占分发许可。页面提供官方英文 PDF，中文正文译本供本地研读。",
     "assets": {}
+  },
+  {
+    "id": "jailfloweval-2026",
+    "name": "JailFlowEval",
+    "title": "JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows",
+    "titleZh": "检验企业工作流能否阻断上游留下的有害目标",
+    "publishedAt": "2026-09-06",
+    "version": "arXiv v1 · 2026.11.30（期刊版于 2026.09.06 首发）",
+    "authors": [
+      "Zhichao Liu",
+      "Haining Yu",
+      "Wenbo Pan",
+      "Xiang Li",
+      "Wenting Zhang",
+      "Bingxuan Wang"
+    ],
+    "institutions": [
+      "Harbin Institute of Technology",
+      "City University of Hong Kong"
+    ],
+    "tags": [
+      "通用评测"
+    ],
+    "summary": "评测覆盖规划、执行、审查和改进四个环节，检验模型能否在工作交接后识别并阻断上游留下的有害目标。",
+    "abstract": "论文以 2,827 个种子意图为基础构造工作流安全任务，在 10 个模型上比较不同环节的表现。相比单轮对话测试，加入工作流上下文后，模型更可能继续推进不安全任务，审查和改进环节也会放大这一风险。结果表明，企业服务的安全检查需要覆盖工作交接后的环节。",
+    "sourceUrl": "https://arxiv.org/abs/2611.41281v1",
+    "sourcePdfUrl": "https://arxiv.org/pdf/2611.41281v1",
+    "codeUrl": null,
+    "citation": "Zhichao Liu et al. (2026). JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows. arXiv:2611.41281v1. Journal version: doi:10.1007/s11761-026-00511-z.",
+    "license": "arXiv non-exclusive distribution",
+    "licenseUrl": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "translationScope": "页面提供中文研究介绍",
+    "publicationStatus": "source-only",
+    "publicationNote": "该版本采用 arXiv 非独占分发许可。本站提供中文研究介绍及官方英文 PDF。",
+    "assets": {}
+  },
+  {
+    "id": "frontiercowork-2026",
+    "name": "FrontierCowork",
+    "title": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
+    "titleZh": "让 Agent 接手专业工作，交出团队可用的成果",
+    "publishedAt": "2026-12-01",
+    "version": "arXiv v1 · 2026.11.30",
+    "authors": [
+      "Zheng Jiang",
+      "Fang Niu",
+      "Yong Yan",
+      "Fangzhou Xiong",
+      "Xinjie Lin",
+      "Yuzhao Peng",
+      "Deyao Hong",
+      "Houde Qian",
+      "Huan-ang Gao",
+      "Lifeng Sun"
+    ],
+    "institutions": [
+      "Tsinghua University"
+    ],
+    "tags": [
+      "办公协作",
+      "通用评测"
+    ],
+    "summary": "用 120 项任务检验 Agent 能否接手已有工作、应对要求变化，并交出团队可以继续使用的成果。",
+    "abstract": "论文覆盖办公文档、沟通、研究、工程、业务运营和媒体设计六个领域。任务基于专家要求和真实材料，交付物包括可用的电子表格和可编辑的设计项目。评测在可复现环境中用程序检查交付物，由独立模型审查难以自动评分的质量。在 10 套受测系统中，最高总分为 58.2/100，该系统在六个领域中的四个仍低于 60 分。",
+    "sourceUrl": "https://arxiv.org/abs/2611.41685v1",
+    "sourcePdfUrl": "https://arxiv.org/pdf/2611.41685v1",
+    "codeUrl": "https://github.com/nf202/FrontierCowork",
+    "citation": "Zheng Jiang et al. (2026). FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work. arXiv:2611.41685v1.",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "translationScope": "正文第 1–12 页，保留结论，排除参考文献和附录",
+    "publicationStatus": "source-only",
+    "publicationNote": "该版本采用 CC BY-NC-ND 4.0 许可。页面提供官方英文 PDF，中文正文译本供本地研读。",
+    "assets": {}
+  },
+  {
+    "id": "context2agent-2026",
+    "name": "Context2Agent Bench",
+    "title": "Context2Agent Bench: Can an AI Agent Learn and Adapt to Changing Business Context?",
+    "titleZh": "构建能跟上业务规则变化的客服 Agent",
+    "publishedAt": "2026-12-01",
+    "version": "arXiv v1 · 2026.11.30",
+    "authors": [
+      "Rishikesh Devanathan",
+      "Muhammad Owais Warsi",
+      "Abhishek E",
+      "Aashraya Sachdeva"
+    ],
+    "institutions": [
+      "Observe.AI",
+      "New Measure"
+    ],
+    "tags": [
+      "客服销售"
+    ],
+    "summary": "用 668 张客服工单检验编码 Agent 能否从分散的企业资料中构建客服 Agent，并在业务规则变化时持续更新。",
+    "abstract": "基准设有六个业务规则阶段和 14 种模拟客户行为。构建 Agent 从企业文档和内部聊天中整理规则，随着政策变化更新客服 Agent。评测用固定规则检查每张工单的处理结果，并区分构建失败和运行失败。在 15,571 场多轮对话中，失败大多发生在客服 Agent 实际处理问询时，即使它已经持有所需规则，仍可能没有正确应用。",
+    "sourceUrl": "https://arxiv.org/abs/2611.40555v1",
+    "sourcePdfUrl": "https://arxiv.org/pdf/2611.40555v1",
+    "codeUrl": "https://github.com/c2a-bench/c2a-bench",
+    "citation": "Rishikesh Devanathan et al. (2026). Context2Agent Bench: Can an AI Agent Learn and Adapt to Changing Business Context? arXiv:2611.40555v1.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "translationScope": "正文第 1–11 页，保留结论和局限，裁去第 11 页右栏的参考文献，排除后续附录",
+    "publicationStatus": "published",
+    "assets": {
+      "enPdf": "https://updates.cyunlab.com/research/enterprise-agent/context2agent-2026/1c8e11df04f14e725ea17e5541ec4f17b714ad1f114a4742c84c62397b1ff6f5/en.pdf",
+      "zhPdf": "https://updates.cyunlab.com/research/enterprise-agent/context2agent-2026/ec535cfd384ac93cd418e3ada7b59e3cbc498d344df776d6f0b2b7ba4cfdcd60/zh.pdf",
+      "enMarkdown": "https://updates.cyunlab.com/research/enterprise-agent/context2agent-2026/8405b8ec832d73cc1db29980d76a6e42791cfa88466a64b0c2b4673af704311d/en.md",
+      "zhMarkdown": "https://updates.cyunlab.com/research/enterprise-agent/context2agent-2026/a9995d613de0226ceffca53f7d3319fface05373f1565a89fd9d098333c771b9/zh.md"
+    }
   }
 ]

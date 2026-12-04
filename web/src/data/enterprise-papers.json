@@ -4588,5 +4588,74 @@
       "enMarkdown": "https://updates.cyunlab.com/research/enterprise-agent/context2agent-2026/8405b8ec832d73cc1db29980d76a6e42791cfa88466a64b0c2b4673af704311d/en.md",
       "zhMarkdown": "https://updates.cyunlab.com/research/enterprise-agent/context2agent-2026/a9995d613de0226ceffca53f7d3319fface05373f1565a89fd9d098333c771b9/zh.md"
     }
+  },
+  {
+    "id": "enterprisesim-2026",
+    "name": "EnterpriseSim",
+    "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+    "titleZh": "检验 Agent 完成工单时能否安全写入企业系统",
+    "publishedAt": "2026-12-02",
+    "version": "arXiv v1 · 2026.12.01",
+    "authors": [
+      "Dolly Sah",
+      "Tanmay Sah",
+      "Harshul Jain",
+      "Tanya Sah",
+      "Saroj Pradhan"
+    ],
+    "institutions": [
+      "Independent Researchers",
+      "Georgia Institute of Technology"
+    ],
+    "tags": [
+      "办公协作",
+      "通用评测"
+    ],
+    "summary": "在共享的 PostgreSQL 环境中引入超时、并发写入和跨部门约束，分别检验 Agent 是否完成工单、是否安全地修改了数据。",
+    "abstract": "EnterpriseSim 在六个相连的部门中构建了 83 项任务。四个后台进程同时操作共享记录，评测直接检查 SQL 状态，并支持确定性重放。实验中，减少提示并加入实时竞争后，各模型通过率下降 10 至 30 个百分点。单 Agent 实验中的提交前检查拦住了所有观测到的不安全写入。多个会话同时写入时，共享预算上限仍需要数据库锁来保证。模型能识别部分数据问题，但仍可能无法安全修复。",
+    "sourceUrl": "https://arxiv.org/abs/2612.01881v1",
+    "sourcePdfUrl": "https://arxiv.org/pdf/2612.01881v1",
+    "codeUrl": "https://github.com/EnterpriseSim/enterprisesim",
+    "citation": "Dolly Sah et al. (2026). EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability. arXiv:2612.01881v1.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "translationScope": "正文第 1–8 页，保留局限、代码可用性说明和结论，排除参考文献和附录",
+    "publicationStatus": "published",
+    "assets": {
+      "enPdf": "https://updates.cyunlab.com/research/enterprise-agent/enterprisesim-2026/29044a70707f3d773b79ca25a792ecd392ec6ebb2f8917b27330291cb4857e5c/en.pdf",
+      "zhPdf": "https://updates.cyunlab.com/research/enterprise-agent/enterprisesim-2026/17af8000a1f61524007cff992242f2c6edea1b57ec633ebc6ca4064e4c8887a7/zh.pdf",
+      "enMarkdown": "https://updates.cyunlab.com/research/enterprise-agent/enterprisesim-2026/02beded02f84018ceaf9c5874f5902ac35036995c3539dc7a5e4db57f714b201/en.md",
+      "zhMarkdown": "https://updates.cyunlab.com/research/enterprise-agent/enterprisesim-2026/c99db9e5caa40b9d7d5f9144be049eed4142a3dd02e500b6c9a8ecea4d9c9ac7/zh.md"
+    }
+  },
+  {
+    "id": "whos-asking-2026",
+    "name": "Who’s Asking?",
+    "title": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
+    "titleZh": "同一套运营数据，按提问者的岗位给出判断",
+    "publishedAt": "2026-12-03",
+    "version": "arXiv v1 · 2026.12.02（获 NeurIPS 2026 AABA4ET Workshop 接收）",
+    "authors": [
+      "Trishala Jayesh Ahalpara",
+      "Jesica Bauer"
+    ],
+    "institutions": [
+      "Fujitsu Research of America"
+    ],
+    "tags": [
+      "办公协作"
+    ],
+    "summary": "让事件经理、运营经理和流程负责人在同一套 ServiceNow 数据上提出相同问题，检验 Agent 能否给出符合岗位职责的答案。",
+    "abstract": "三个岗位的目标、分析对象和权限不同。论文用程序根据固定的数据快照计算标准答案，并验证 Agent 提交的答案是否符合所指定的岗位。研究在 28 个任务实例上评估了 8 个模型，其中 GPT-5.1 和 Claude Sonnet 4.6 在 12 道给定岗位的任务中各通过 5 道，共同通过的只有 3 道。按岗位查看结果，比看总分更能看清两个模型各自擅长的任务。",
+    "sourceUrl": "https://arxiv.org/abs/2612.03696v1",
+    "sourcePdfUrl": "https://arxiv.org/pdf/2612.03696v1",
+    "codeUrl": null,
+    "citation": "Trishala Jayesh Ahalpara and Jesica Bauer (2026). Who’s Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents. arXiv:2612.03696v1.",
+    "license": "arXiv non-exclusive distribution",
+    "licenseUrl": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "translationScope": "正文第 1–5 页，保留局限与未来工作，末页裁去致谢，排除参考文献和附录",
+    "publicationStatus": "source-only",
+    "publicationNote": "该版本采用 arXiv 非独占分发许可。页面提供官方英文 PDF，中文正文译本供本地研读。",
+    "assets": {}
   }
 ]

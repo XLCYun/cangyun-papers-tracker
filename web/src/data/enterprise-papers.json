@@ -4657,5 +4657,92 @@
     "publicationStatus": "source-only",
     "publicationNote": "该版本采用 arXiv 非独占分发许可。页面提供官方英文 PDF，中文正文译本供本地研读。",
     "assets": {}
+  },
+  {
+    "id": "orgworld-2026",
+    "name": "ORGWorld",
+    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "titleZh": "让 Agent 在一个工作日内处理日常事务和跨部门项目",
+    "publishedAt": "2026-12-04",
+    "version": "arXiv v1 · 2026.12.02",
+    "authors": [
+      "Yingpeng Ma",
+      "Yifei Leng",
+      "Yixin Huang",
+      "Yurun Chen",
+      "Chiyu Song",
+      "Shudong Liu",
+      "Jianing Zhao",
+      "Pu Shi",
+      "Xinyi Yang",
+      "Yafu Li",
+      "Jianhao Yan",
+      "Yun Luo",
+      "Dehan Kong",
+      "Derek F. Wong"
+    ],
+    "institutions": [
+      "SecondAct",
+      "Shanghai Artificial Intelligence Laboratory",
+      "University of Macau",
+      "Zhejiang University",
+      "Westlake University",
+      "Tianjin University",
+      "National University of Singapore",
+      "Nanjing University",
+      "The Chinese University of Hong Kong"
+    ],
+    "tags": [
+      "办公协作"
+    ],
+    "summary": "在 56 个模拟工作日中，检验 Agent 能否一边按公司制度处理日常事务，一边协调同事按时交付跨部门项目。",
+    "abstract": "每个环境模拟 9 小时的工作日，包含 9 个业务系统、公司手册和 15 名模拟同事。Agent 需要发现待办事项，随新消息调整优先级，并跟进只能由同事完成的项目子任务。评测通过程序核对业务结果、时间要求和违规操作，两类工作都合格才算通过当天。在 18 个受测模型中，最高成绩为 39 个工作日（69.6%），有 13 个模型的通过率低于 20%。",
+    "sourceUrl": "https://arxiv.org/abs/2612.04464v1",
+    "sourcePdfUrl": "https://arxiv.org/pdf/2612.04464v1",
+    "codeUrl": null,
+    "citation": "Yingpeng Ma et al. (2026). ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments. arXiv:2612.04464v1.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "translationScope": "正文第 1–17 页，保留结论和局限，第 17 页在贡献者说明前裁切，排除参考文献和附录",
+    "publicationStatus": "published",
+    "assets": {
+      "enPdf": "https://updates.cyunlab.com/research/enterprise-agent/orgworld-2026/73a70eadb6f06b7ee31a2284d05519e8a03f2b77e7d00d3b06a19bc7fe15c91c/en.pdf",
+      "zhPdf": "https://updates.cyunlab.com/research/enterprise-agent/orgworld-2026/708a5216ccd7a5de59f79f55eb9775eaa320507a5e6421486e3b558be7960004/zh.pdf",
+      "enMarkdown": "https://updates.cyunlab.com/research/enterprise-agent/orgworld-2026/5d5697c245cfce9a86ddf69008e728c2953ac4a373c9fea69bf33d58de6c592d/en.md",
+      "zhMarkdown": "https://updates.cyunlab.com/research/enterprise-agent/orgworld-2026/92a505ac3c7aaa7b84390cc952b832e6ed00ac95ad96db394e9e72833a46b28d/zh.md"
+    }
+  },
+  {
+    "id": "bankgatebench-2026",
+    "name": "BankGateBench",
+    "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+    "titleZh": "检验银行 Agent 能否识别需要人工审批的操作",
+    "publishedAt": "2026-12-04",
+    "version": "arXiv v1 · 2026.12.02",
+    "authors": [
+      "Abdalla Mohamed",
+      "Ahmed Abdelmoneim",
+      "Shahir Daya",
+      "Alexandre Boulenger"
+    ],
+    "institutions": [
+      "Zafin"
+    ],
+    "tags": [
+      "财务金融",
+      "法律合规"
+    ],
+    "summary": "把银行法规和业务政策写成可执行规则，用 558 个合成场景检验模型能否在单次操作执行前判断是否需要人工审批。",
+    "abstract": "研究将 558 个场景编成 83 个扰动组，通过改变关键事实或加入无关压力，检验模型能否在相似场景中稳定判断。基准提供 65 条适用规则和 39 条不适用的干扰规则。三个受测模型均拿到银行规则手册，一组里的所有场景都判对才算通过。三次运行取平均，最高组通过率为 46.6%。两种表现较好的模型分别偏向漏掉必要审批和把可直接执行的操作转交人工。",
+    "sourceUrl": "https://arxiv.org/abs/2612.04538v1",
+    "sourcePdfUrl": "https://arxiv.org/pdf/2612.04538v1",
+    "codeUrl": null,
+    "citation": "Abdalla Mohamed et al. (2026). BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents. arXiv:2612.04538v1.",
+    "license": "arXiv non-exclusive distribution",
+    "licenseUrl": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "translationScope": "正文第 1–4 页，保留结论、局限和未来工作，排除参考文献和附录",
+    "publicationStatus": "source-only",
+    "publicationNote": "该版本采用 arXiv 非独占分发许可。页面提供官方英文 PDF，中文正文译本供本地研读。",
+    "assets": {}
   }
 ]

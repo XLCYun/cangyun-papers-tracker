@@ -1,7 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T13:31:51.202369+08:00",
+  "updatedAt": "2026-12-08T20:31:47.245798+08:00",
   "days": [
+    {
+      "date": "2026-12-08",
+      "count": 490,
+      "sha256": "caf53038c3925a79aef8c8bee418131419998ce95a5f2c5b7eb178b78e39bb13",
+      "file": "2026-12-08/caf53038c3925a79aef8c8bee418131419998ce95a5f2c5b7eb178b78e39bb13.json"
+    },
     {
       "date": "2026-12-07",
       "count": 189,
